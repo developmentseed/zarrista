@@ -5411,7 +5411,7 @@ dependencies = [
  "zarrs_metadata",
  "zarrs_metadata_ext",
  "zarrs_plugin",
- "zarrs_storage",
+ "zarrs_storage 0.4.3",
  "zstd 0.13.3",
 ]
 
@@ -5439,7 +5439,7 @@ dependencies = [
  "inventory",
  "zarrs_metadata",
  "zarrs_plugin",
- "zarrs_storage",
+ "zarrs_storage 0.4.3",
 ]
 
 [[package]]
@@ -5460,7 +5460,7 @@ dependencies = [
  "zarrs_data_type",
  "zarrs_metadata",
  "zarrs_plugin",
- "zarrs_storage",
+ "zarrs_storage 0.4.3",
 ]
 
 [[package]]
@@ -5494,7 +5494,7 @@ dependencies = [
  "positioned-io",
  "thiserror 2.0.21",
  "walkdir",
- "zarrs_storage",
+ "zarrs_storage 0.4.3",
 ]
 
 [[package]]
@@ -5507,7 +5507,7 @@ dependencies = [
  "futures",
  "icechunk",
  "tokio",
- "zarrs_storage",
+ "zarrs_storage 0.4.3",
 ]
 
 [[package]]
@@ -5540,14 +5540,14 @@ dependencies = [
 
 [[package]]
 name = "zarrs_object_store"
-version = "0.6.2"
+version = "0.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ba1662bcdc585be1923a8b98ee5d6314d19af8c5775d6516a69ca33fd88b46af"
+checksum = "5b13d6a084c5019fd6d38905308ad3c1336cda043c45e475872b72d3d1c747d5"
 dependencies = [
  "async-trait",
  "futures",
- "object_store 0.13.2",
- "zarrs_storage",
+ "object_store 0.14.1",
+ "zarrs_storage 0.4.6",
 ]
 
 [[package]]
@@ -5577,6 +5577,22 @@ dependencies = [
 ]
 
 [[package]]
+name = "zarrs_storage"
+version = "0.4.6"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "73f5a1e068f94a8966e23ff845d8ecfce64e5c7ed6f4db8fd24f0166c7e031d2"
+dependencies = [
+ "async-trait",
+ "auto_impl",
+ "bytes",
+ "derive_more",
+ "futures",
+ "itertools 0.14.0",
+ "thiserror 2.0.21",
+ "unsafe_cell_slice",
+]
+
+[[package]]
 name = "zarrs_zip"
 version = "0.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -5588,7 +5604,7 @@ dependencies = [
  "itertools 0.14.0",
  "rc-zip",
  "thiserror 2.0.21",
- "zarrs_storage",
+ "zarrs_storage 0.4.3",
 ]
 
 [[package]]
